@@ -47,7 +47,7 @@ see [Note #1](https://github.com/reobf/Programmable-Hatches-Mod/wiki/Note-%231)
 
 ###  noFixTossBug=false
 
-禁用修复GT机器悬浮小窗口拖到主窗口外点击物品槽会丢出物品的bug的Mixin,仅客户端有效
+禁用修复GT机器的悬浮小窗口拖到主窗口外点击物品槽会丢出物品的bug的Mixin,仅客户端有效
 
 ###  noRecipeFilterForDualHatch
 
