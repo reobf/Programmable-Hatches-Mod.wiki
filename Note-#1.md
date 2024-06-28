@@ -21,13 +21,14 @@
 
 ### 1.自动修复
 
+更推荐使用第二种方法
 **请做好备份**<br>**请做好备份**<br>**请做好备份**<br>
 处理前请最好使用升级前的版本进入游戏,尽量停掉所有AE的合成任务<br>
 升级mod文件后<br>
 在/.minecraft/config/programmablehatches.cfg中将FixCircuit设为true(无此选项请装新版mod启动一次)<br>
 再进入游戏,经过的区块在加载物品时会将旧版电路转换为新版<br>
 mod读取到FixCircuit=true生效后,会将其立刻置false,所以这个选项效果持续到客户端/服务端关闭,再次启动时若需要开启需要重写手动设true(即:开一次生效一次)<br>
-这个功能使用mixin修改了minecraft的底层代码来达到这个效果,可能导致不稳定甚至坏档,如果没有必要不建议常开,也务必请在**开启该选项前做好备份**<br>
+这个功能使用mixin修改了minecraft的底层代码来达到这个效果,不保证稳定性,如果没有必要不建议常开,也务必请在**开启该选项前做好备份**<br>
 因此跑完图后,建议立刻重启游戏让此功能关闭<br>
 
 如果确定用不到/不会再用这个功能,可以在/.minecraft/config/proghatches.mixin.properties加入noMigrateProgrammingCircuitMixin=true彻底禁用该mixin以提高稳定性
