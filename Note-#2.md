@@ -39,6 +39,7 @@ see [Note #1](https://github.com/reobf/Programmable-Hatches-Mod/wiki/Note-%231)
 **当且仅当**这些选项为**true**时才会**禁用**特定Mixin<br>
 如果缺失或者设为其他内容则不禁用<br>
 其中一些选项没有出现是正常的,可能是旧版配置,删除这个文件重启游戏就能使其全部生成(如果从来没有手动改动过这个文件,删除此文件是安全的)
+默认情况下,所有选项都是false(即:不禁用Mixin/使用Mixin)
 
 ###  noPatternEncodingMixin
 
