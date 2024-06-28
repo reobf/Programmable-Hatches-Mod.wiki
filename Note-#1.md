@@ -21,8 +21,8 @@
 
 ### 1.自动修复
 
-更推荐使用第二种方法
-**请做好备份**<br>**请做好备份**<br>**请做好备份**<br>
+更推荐使用第二种方法<br>
+**请做好备份**<br>**请做好备份**<br>**请做好备份**<br><br>
 处理前请最好使用升级前的版本进入游戏,尽量停掉所有AE的合成任务<br>
 升级mod文件后<br>
 在/.minecraft/config/programmablehatches.cfg中将FixCircuit设为true(无此选项请装新版mod启动一次)<br>
