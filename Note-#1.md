@@ -19,9 +19,12 @@
 对于样板失效的问题有以下三种解决方案<br>
 
 
-### 1.自动修复
+### 1.~~自动修复~~
+已移除，请使用第二种方法<br>
+<details>
+<summary>展开查看</summary>
+<pre><code>
 
-更推荐使用第二种方法<br>
 **请做好备份**<br>**请做好备份**<br>**请做好备份**<br><br>
 处理前请最好使用升级前的版本进入游戏,尽量停掉所有AE的合成任务<br>
 升级mod文件后<br>
@@ -32,6 +35,11 @@ mod读取到FixCircuit=true生效后,会将其立刻置false,所以这个选项�
 因此跑完图后,建议立刻重启游戏让此功能关闭<br>
 
 如果确定用不到/不会再用这个功能,可以在/.minecraft/config/proghatches.mixin.properties加入noMigrateProgrammingCircuitMixin=true彻底禁用该mixin以提高稳定性
+
+
+
+</code></pre>
+</details>
 
 ### 2.工具修复
 
